@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "My habit tracker",
+  "short_name": "Habits",
+  "description": "Track daily habits, keep a streak, sleep earlier and earn your own rewards.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbe0d0",
+  "theme_color": "#fbe0d0",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
